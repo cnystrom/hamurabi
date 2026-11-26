@@ -1,12 +1,12 @@
 # Hamurabi
 
-A turn-based city-management game, ported to C by Chris Nystrom in
-January 2000 from the classic BASIC *Hamurabi* game, with some rule
-changes and comments. Version 1.01.
+A turn-based city-management game by Chris Nystrom and James (J.R.)
+McConnell, ported to C in January 2000 from the classic BASIC
+*Hamurabi* game, with some rule changes and comments. Version 1.01.
 
-James (J.R.) McConnell sent back this cleaned-up `Hamurabi.cpp` on
-31 January 2000. Chris is the author; James's cleanup is gratefully
-acknowledged.
+Chris wrote the C port; James sent back this cleaned-up and expanded
+`Hamurabi.cpp` on 31 January 2000, adding the rules header, comments,
+function declarations and code cleanup.
 
 `hamurabi-draft.c` is Chris's earlier, unfinished C draft, emailed on
 28 January 2000. It is kept here as history. Only the opening report
@@ -14,7 +14,7 @@ and the "buy acres" prompt are coded.
 
 ## License
 
-Copyright (C) 2000 Chris Nystrom. Released under the GNU General Public
+Copyright (C) 2000 Chris Nystrom and James (J.R.) McConnell. Released under the GNU General Public
 License, version 2 or (at your option) any later version. See `COPYING`.
 
 ## Build
