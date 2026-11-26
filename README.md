@@ -12,29 +12,30 @@ acknowledged.
 28 January 2000. It is kept here as history. Only the opening report
 and the "buy acres" prompt are coded.
 
-The 2000 sources did not include a license, and none has been added.
+## License
+
+Copyright (C) 2000 Chris Nystrom. Released under the GNU General Public
+License, version 2 or (at your option) any later version. See `COPYING`.
 
 ## Build
 
-The 2000 `Hamurabi.cpp` is mostly C with C++-style comments. It builds
-as C with gcc 14.2:
-
 ```sh
-gcc -x c -std=gnu89 -o hamurabi Hamurabi.cpp
+make
 ./hamurabi
 ```
 
-Modern g++ does not compile it as-is: `typedef int bool` clashes with
-C++, and `void main` is not allowed. To build with g++, drop that
-typedef, change `void main` to `int main`, and return 0 at the end of
-`main`.
+## Changes in 1.0.1 (2026)
 
-The draft builds with warnings (`void main`, `gets`) and exits after the
-first prompt:
+Three small fixes so it builds and plays correctly with a modern
+compiler. Everything else is as written in 2000.
 
-```sh
-gcc -std=c89 -o hamurabi-draft hamurabi-draft.c
-```
+- Line 56: removed `typedef int bool` (bool is built into C++).
+- Line 92: `void main` is now `int main`, returning 0 at the end.
+- Line 239: new arrivals were computed with `< 1` (a comparison);
+  it now divides by 2, as the comment says.
+
+The unfinished draft builds with warnings and exits after the first
+prompt: `gcc -std=c89 -o hamurabi-draft hamurabi-draft.c`
 
 ## Play
 

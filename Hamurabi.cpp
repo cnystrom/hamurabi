@@ -53,7 +53,7 @@
 #endif
 
 /* Useful typedefs */
-typedef int bool;
+/* typedef int bool; -- removed 2026: bool is built into C++ */
 
 // Function delecrations.
 void error_routine (void);
@@ -89,7 +89,7 @@ int nTtlBush = 2800;    /* bushels in grainery */
 int nTtlLand = 1000;    /* acres owned by city */
 
 
-void main (void)
+int main (void)
 {
 	bool bPlague = FALSE;	/* Has there been a plague? */
 	int nPplArr = 0;		/* people that came to the city  */
@@ -236,7 +236,7 @@ void main (void)
 		nPplArr = 0;
 		if (nPplStrv < 0) // if there is extra food new people may arrive.
 		{
-			nPplArr = (-nPplStrv) < 1; // For each 2 people worth of extra food 1 new person will arrive.
+			nPplArr = (-nPplStrv) / 2; // For each 2 people worth of extra food 1 new person will arrive.
 			nPplStrv = 0; // Needed to handle neg value.
 		}
 
@@ -299,7 +299,7 @@ void main (void)
 	// Do cleanup, say good-by, and exit.
 	printf ("\n\nGoodby Hamurabi...");
 
-	return;
+	return 0;
 }
 
 void error_routine(void)
