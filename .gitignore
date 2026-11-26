@@ -1,0 +1,6 @@
+hamurabi
+hamurabi-draft
+hamurabi-as-c
+*.o
+*.exe
+a.out
