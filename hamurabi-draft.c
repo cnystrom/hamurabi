@@ -1,4 +1,6 @@
-
+/* hamurabi-draft.c — Chris Nystrom, 28 January 2000 (unfinished draft).
+ * Public domain (Unlicense). See LICENSE.
+ */
 
 #include <stdio.h>
 #include <stdlib.h>

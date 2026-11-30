@@ -2,6 +2,7 @@
  * HAMURABI: Game of Hamurabi - Version 1.01
  *
  * Author: Chris Nystrom, CHANGEME
+ * License: public domain (Unlicense). See LICENSE.
  * Version: 1.00
  * Creation: 29 January 2000
  * 

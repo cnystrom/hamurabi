@@ -14,8 +14,12 @@ and the "buy acres" prompt are coded.
 
 ## License
 
-Copyright (C) 2000 Chris Nystrom and James (J.R.) McConnell. Released under the GNU General Public
-License, version 2 or (at your option) any later version. See `COPYING`.
+Written by Chris Nystrom and James (J.R.) McConnell. Released into the
+public domain (Unlicense). See `LICENSE`.
+
+The original 2000 sources had no license. Version 1.0.1 was first
+published under GNU GPL 2; in November 2026 the license was changed
+to the Unlicense.
 
 ## Build
 
